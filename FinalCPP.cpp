@@ -130,15 +130,15 @@ int main()
 
 			if(numten[i]%2)
 			{
-				if(minE>numten[i])
+				if(minO>numten[i])
 				{
-					minE=numten[i];
+					minO=numten[i];
 
 				}
 			
 				if(maxE<numten[i])
 				{
-					maxE=numten[i];
+					maxO=numten[i];
 
 				}
 			}
@@ -148,20 +148,20 @@ int main()
 		{
 			if(!(numten[i]%2))
 			{
-				if(minO>numten[i])
+				if(minE>numten[i])
 				{
-					minO=numten[i];
+					minE=numten[i];
 				}
 				
-				if(maxO<numten[i])
+				if(maxE<numten[i])
 				{
-					maxO=numten[i];
+					maxE=numten[i];
 				}
 			}
 		}
 		
-		cout<<"Odd Number is the smallest is "<<minE<<" and the most is "<<maxE<<endl;
-		cout<<"Even Number is the smallest is "<<minO<<" and the most is "<<maxO<<endl;
+		cout<<"Odd Number is the smallest is "<<minO<<" and the most is "<<maxO<<endl;
+		cout<<"Even Number is the smallest is "<<minE<<" and the most is "<<maxE<<endl;
 
 		
 

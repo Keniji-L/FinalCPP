@@ -136,7 +136,7 @@ int main()
 
 				}
 			
-				if(maxE<numten[i])
+				if(maxO<numten[i])
 				{
 					maxO=numten[i];
 
